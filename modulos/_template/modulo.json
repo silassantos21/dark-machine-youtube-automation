@@ -1,0 +1,21 @@
+{
+  "theme": "Tema específico deste vídeo, ex: 'A lebre que aprendeu a esperar sua vez'",
+  "niche": "Nicho detectado a partir do tema, ex: 'infantil'",
+  "title": "Título do vídeo para o YouTube",
+  "script": "Roteiro completo em markdown: gancho -> desenvolvimento -> ponto culminante -> encerramento com CTA",
+  "scenes": [
+    {
+      "order": 1,
+      "narration_text": "Texto exato a ser narrado nesta cena, em português.",
+      "visual_prompt": "Image prompt in English for this scene, 16:9, no text, no real identifiable faces, consistent with the chosen visual style"
+    }
+  ],
+  "thumbnail_prompt": "Image prompt in English for the thumbnail",
+  "music_prompt": "Estilo de trilha de fundo instrumental sugerido, ou null se não quiser trilha",
+  "seo": {
+    "title": "Título otimizado para busca no YouTube",
+    "description": "Descrição com pelo menos 150 palavras, resumindo o gancho sem entregar o clímax, terminando com CTA",
+    "tags": ["tag1", "tag2"]
+  },
+  "style_notes": "Direção de arte / estilo visual consistente usado em todas as cenas deste vídeo, e qualquer outra nota relevante de produção"
+}
